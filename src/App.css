@@ -6,6 +6,13 @@ html {
 
 @import "tailwindcss";
 
+@source "../src";
+
+/* Safelist grid classes used as props */
+.safelist {
+  @apply sm:col-span-4 sm:col-span-8 sm:row-span-2 sm:grid-cols-12;
+}
+
 @theme {
   --font-body: "Inter", sans-serif;
   --font-poppins: "Poppins", sans-serif;
